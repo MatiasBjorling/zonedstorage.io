@@ -79,3 +79,4 @@ We follow the Contributor Covenant Code of Conduct as outline [here](CODE_OF_CON
 ## Copying and License
 
 The site source code is released as open source software under the GPL v3 license, see [COPYING](COPYING) and the [LICENSE](LICENSE) files in the project root for the full copying and license texts.
+testing line B
